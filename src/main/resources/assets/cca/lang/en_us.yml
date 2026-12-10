@@ -19,6 +19,7 @@ cca:
 
     EnderDragonPartCanUseEndPortal:
       desc: Allow ender dragon part to pass through end portal
+      extra.0: Dangerous function, improper use will cause the game to crash!
 
     EndermanCannotPickUpBlocksInNether:
       desc: Protect your nether terrain from being destroyed by Enderman and prevent a large number of Enderman from not despawning after picking up blocks.
@@ -28,6 +29,7 @@ cca:
 
     ItemShadowing:
       desc: It has a shadow! (Use the ItemStack code in section 1.16.5)
+      extra.0: Dangerous function, improper use will cause the game to crash!
 
     NoBatSpawn:
       desc: Makes bats no longer spawn.

@@ -22,7 +22,9 @@ cca:
     EnderDragonPartCanUseEndPortal:
       name: 末影龙部件可使用末地传送门
       desc: 允许末影龙的部件通过末地传送门
-      extra.0: 把末影龙送到主世界需要分几步?
+      extra:
+        "0": 把末影龙送到主世界需要分几步?
+        "1": 危险功能, 不当使用会导致游戏崩溃!
 
     EndermanCannotPickUpBlocksInNether:
       name: 末影人不能在下界拾取方块
@@ -35,6 +37,7 @@ cca:
     ItemShadowing:
       name: 物品分身
       desc: 它有一个影子! (使用了部分1.16.5的ItemStack逻辑)
+      extra.0: 危险功能, 不当使用会导致游戏崩溃!
 
     NoBatSpawn:
       name: 禁用蝙蝠生成
