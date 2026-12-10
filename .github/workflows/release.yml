@@ -17,7 +17,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version: '25'
-          distribution: 'microsoft'
+          distribution: 'zulu'
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
       - name: run mixin auditor
