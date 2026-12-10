@@ -23,7 +23,6 @@ package com.github.crystal0404.mods.crystalcarpetaddition.mixins.rule.ReIntroduc
 import com.github.crystal0404.mods.crystalcarpetaddition.CCASettings;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.util.Mth;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -93,7 +92,7 @@ public abstract class RaiderMixin extends PatrollingMonster {
                 MobEffectInstance statusEffectInstance2 = new MobEffectInstance(
                         MobEffects.BAD_OMEN,
                         120000,
-                        Mth.clamp(i, 0, 4),
+                        Math.clamp(i, 0, 4),
                         false,
                         false,
                         true
